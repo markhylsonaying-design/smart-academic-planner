@@ -1,0 +1,7 @@
+{
+  "name": "smart-academic-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Deployable Smart Academic Planner web app.",
+  "engines": { "node": ">=18" }
+}

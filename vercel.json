@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/maks.js": {
+      "maxDuration": 30
+    }
+  }
+}
